@@ -9,7 +9,7 @@
 
 2. **Clone and Build**
    ```bash
-   git clone https://github.com/yourusername/KiteGlance-macOS
+   git clone https://github.com/sasly2048/KiteGlance-macOS
    cd KiteGlance-macOS
    swift run generate-assets
    swift build -c debug

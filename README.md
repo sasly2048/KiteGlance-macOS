@@ -73,7 +73,7 @@ the release command flips to `x86_64` for the latter).
 ### Quick Development Build (no signing)
 
 ```bash
-git clone https://github.com/yourusername/KiteGlance-macOS
+git clone https://github.com/sasly2048/KiteGlance-macOS
 cd KiteGlance-macOS
 
 # One command: generates assets, builds debug, creates runnable .app
